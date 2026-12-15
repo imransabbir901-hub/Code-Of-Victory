@@ -1,0 +1,6 @@
+{
+  "name": "Victory Day 1971 — Procedural Canvas Poster",
+  "description": "Pure HTML5 Canvas 2D procedural poster artwork celebrating Bangladesh Victory Day (16 December 1971).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
